@@ -1,13 +1,12 @@
-# HP Fulfillment Service
+# HP Returns Service
 
 ## Infrastructure
 
-The Fulfillment microservice runs on Tropos infrastructure (Stratus) using an additional integration AWS accounts to provide extra resources like database, etc. The ApiGee proxy is also used to provide external access for a specific Fulfillment service endpoint.
+The Returns microservice runs on Tropos infrastructure (Stratus) using an additional integration AWS accounts to provide extra resources like secrets, etc. The ApiGee proxy is also used to provide external access for a specific returns service endpoint.
 
 **Infrastructure Inventory:**
 |  |  | 
 ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
 Tropos | https://portal.tropos-rnd.com/projects/stratus/services/returns
 -- | --
 Git Repository (Terraform/Terragrunt) | https://github.azc.ext.hp.com/stratus/stratus-returns-devops
@@ -26,7 +25,6 @@ ApiGee Pipeline | https://dev.azure.com/hpcodeway/Stratus/\_build?definitionId=1
 
 |  |  |
 -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
 Git   Repository | https://github.azc.ext.hp.com/stratus/returns
 -- | --
 Git E2E Repository | https://github.azc.ext.hp.com/stratus/returns-promotion-e2e
