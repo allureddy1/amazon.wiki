@@ -8,7 +8,6 @@ The Returns microservice runs on Tropos infrastructure (Stratus) using an additi
 |  |  | 
 ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Tropos | https://portal.tropos-rnd.com/projects/stratus/services/returns
--- | --
 Git Repository (Terraform/Terragrunt) | https://github.azc.ext.hp.com/stratus/stratus-returns-devops
 Pipeline (dev) | https://dev.azure.com/hpcodeway/Stratus/_build?definitionId=15010
 Pipeline (pie) | https://dev.azure.com/hpcodeway/Stratus/_build?definitionId=15878
@@ -26,7 +25,6 @@ ApiGee Pipeline | https://dev.azure.com/hpcodeway/Stratus/\_build?definitionId=1
 |  |  |
 -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Git   Repository | https://github.azc.ext.hp.com/stratus/returns
--- | --
 Git E2E Repository | https://github.azc.ext.hp.com/stratus/returns-promotion-e2e
 Pipeline (dev) | https://dev.azure.com/hpcodeway/Stratus/_build?definitionId=16336
 Pipeline (pie) | https://dev.azure.com/hpcodeway/Stratus/_build?definitionId=15011
