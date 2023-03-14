@@ -1,7 +1,8 @@
 **Infrastructure Inventory:**
 
-Tropos | https://portal.tropos-rnd.com/projects/stratus/services/returns
+
 -- | --
+Tropos | https://portal.tropos-rnd.com/projects/stratus/services/returns
 Git Repository (Terraform/Terragrunt) | https://github.azc.ext.hp.com/stratus/stratus-returns-devops
 Pipeline (dev) | https://dev.azure.com/hpcodeway/Stratus/_build?definitionId=15010
 Pipeline (pie) | https://dev.azure.com/hpcodeway/Stratus/_build?definitionId=15878
