@@ -1,7 +1,5 @@
 **Infrastructure Inventory:**
 
-
-
 Tropos | https://portal.tropos-rnd.com/projects/stratus/services/returns
 -- | --
 Git Repository (Terraform/Terragrunt) | https://github.azc.ext.hp.com/stratus/stratus-returns-devops
@@ -16,8 +14,7 @@ ApiGee Proxy | https://hp.apigee.com/platform/hpcorp-volga/proxies/FulfillmentAP
 ApiGee Repository | https://github.azc.ext.hp.com/stratus/stratus-apigee/tree/master/api-proxies/ReturnsAPIs
 ApiGee Pipeline | https://dev.azure.com/hpcodeway/Stratus/\_build?definitionId=1235
 
-
-
+**Service Inventory:**
 Git   Repository | https://github.azc.ext.hp.com/stratus/returns
 -- | --
 Git E2E Repository | https://github.azc.ext.hp.com/stratus/returns-promotion-e2e
