@@ -30,19 +30,3 @@ ApiGee Endpoint (stg) |  
 
 
 
-</body>
-
-</html>
-
-Tropos	https://portal.tropos-rnd.com/projects/stratus/services/returns
-Git Repository (Terraform/Terragrunt)	https://github.azc.ext.hp.com/stratus/stratus-returns-devops
-Pipeline (dev)	https://dev.azure.com/hpcodeway/Stratus/_build?definitionId=15010
-Pipeline (pie)	https://dev.azure.com/hpcodeway/Stratus/_build?definitionId=15878
-Pipeline (stg)	https://dev.azure.com/hpcodeway/Stratus/_build?definitionId=19103
-Database (dev)	stratus-returns-dev
-Database (pie)	stratus-returns-pie
-Database (stg)	stratus-returns-stg
-Database Credentials	
-ApiGee Proxy	https://hp.apigee.com/platform/hpcorp-volga/proxies/FulfillmentAPIs/overview/19
-ApiGee Repository	https://github.azc.ext.hp.com/stratus/stratus-apigee/tree/master/api-proxies/ReturnsAPIs
-ApiGee Pipeline	[https://dev.azure.com/hpcodeway/Stratus/\_build?definitionId=1235](https://dev.azure.com/hpcodeway/Stratus/%5C_build?definitionId=1235)
